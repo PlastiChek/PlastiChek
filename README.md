@@ -1,16 +1,18 @@
-## Hi there 👋
+# About Me
 
-<!--
-**PlastiChek/PlastiChek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! My name is Roman Mikhailov 
 
-Here are some ideas to get you started:
+## Finished Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Проект 1** — краткое описание проекта.
+
+## Current Projects
+
+* **Проект 2** — описание текущего проекта.
+  * *Stack:* Python, JavaScript
+
+## Contacts
+
+* 📞 +7 999 000 00 00
+* 💼 [LinkedIn](https://linkedin.com)
+* ✉️ [Gmail](mailto:example@gmail.com)
