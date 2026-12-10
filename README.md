@@ -4,7 +4,9 @@ Hello! My name is Roman Mikhailov
 
 ## Finished Projects
 
-* **Проект 1** — краткое описание проекта.
+* 1) LiAs (Librarian Assistant) — A desktop application designed to streamline a librarian's daily workflow. Built with Python, PyQt, and SQLite, it offers an intuitive UI to add, edit, delete, and sort books, with one-click export to Excel.
+  2) Plumber — A tile-rotation puzzle game built in Pygame. The objective is to form a single connected pipeline across a grid by rotating individual pipe segments with mouse clicks.
+  3) 
 
 ## Current Projects
 
