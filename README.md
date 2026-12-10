@@ -5,8 +5,8 @@ Hello! My name is Roman Mikhailov
 ## Finished Projects
 
 * 1\) LiAs (Librarian Assistant) — A desktop application designed to streamline a librarian's daily workflow. Built with Python, PyQt, and SQLite, it offers an intuitive UI to add, edit, delete, and sort books, with one-click export to Excel.
-  2\) Plumber — A tile-rotation puzzle game built in Pygame. The objective is to form a single connected pipeline across a grid by rotating individual pipe segments with mouse clicks.
-  3\) YLWebProject — An e-commerce web platform built with Flask and SQLite featuring multi-vendor support, shopping cart management, and Yandex Maps API integration. Paired with two python-telegram-bot services for automated news broadcasts and live customer support chat.
+* 2\) Plumber — A tile-rotation puzzle game built in Pygame. The objective is to form a single connected pipeline across a grid by rotating individual pipe segments with mouse clicks.
+* 3\) YLWebProject — An e-commerce web platform built with Flask and SQLite featuring multi-vendor support, shopping cart management, and Yandex Maps API integration. Paired with two python-telegram-bot services for automated news broadcasts and live customer support chat.
 
 ## Current Projects
 
